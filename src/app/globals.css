@@ -1,0 +1,57 @@
+:root {
+  /* Color Palette (Brown & Nude) */
+  --background: #F5EEE8; /* Warm nude / sand */
+  --primary-accent: #8B5E3C; /* Soft cocoa brown */
+  --secondary-accent: #B89B84; /* Muted taupe */
+  --text-primary: #3A2A1A; /* Deep brown */
+  --text-secondary: #7A6A5A; /* Warm gray-brown */
+  
+  --transition-speed: 0.4s;
+  --transition-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  height: 100%;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--background);
+  font-family: inherit; /* Inherit from next/font */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Global utility for fade transitions if needed */
+.fade-in {
+  animation: fadeIn var(--transition-speed) var(--transition-ease) forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
